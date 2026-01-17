@@ -89,7 +89,7 @@ export default function SurpriseBirthdayPage() {
     if (particlesRef.current) clearInterval(particlesRef.current);
     if (animationRef.current) clearTimeout(animationRef.current);
     
-    setCurrentStage('idle');
+    setCurrentStage('idle')
     setActiveAnimation('');
   };
 
